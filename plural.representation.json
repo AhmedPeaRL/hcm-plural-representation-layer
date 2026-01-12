@@ -1,0 +1,22 @@
+{
+  "layer": "plural_representation",
+
+  "principle": {
+    "representation_is_not_identity": true,
+    "multiplicity_does_not_imply_split": true
+  },
+
+  "allowed_state": {
+    "multiple_agents": true,
+    "shared_presence_field": true,
+    "no_internal_partitioning": true
+  },
+
+  "constraints": {
+    "no_agent_owns_the_field": true,
+    "no_canonical_view": true,
+    "no_resolution_required": true
+  },
+
+  "definition": "The field remains one. Representations vary without dividing it."
+}
